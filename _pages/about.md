@@ -18,9 +18,9 @@ selected_papers: false # includes a list of papers marked as "selected={true}"
 ---
 
 ---------------------------------------
-Hi, my name is Yoshinari Takayama. I work on making formal guarantees hold up on real systems — taking control specifications that are expressive on paper and making them *tractable* to compute, *real* to deploy, and *sound* to trust.
+Hi, I'm Yoshinari Takayama. I work on making formal guarantees hold up on real systems — taking control specifications that are expressive on paper and making them *tractable* to compute, *real* to deploy, and *sound* to trust.
 
-I'm a 3rd-year Ph.D. student in control system engineering at the [Laboratory of Signals and Systems (L2S)](https://l2s.centralesupelec.fr), [CentraleSupélec](https://www.centralesupelec.fr/en/), [University of Paris-Saclay](https://www.universite-paris-saclay.fr/en/) in France, funded by the French National Research Agency (ANR). I completed my master's degree at the Graduate School of Informatics, [Kyoto University](https://www.kyoto-u.ac.jp/en), advised by Prof. [Toshiyuki Ohtsuka](http://www.ids.sys.i.kyoto-u.ac.jp/~ohtsuka/index.htm), and my bachelor's degree at the School of Informatics and Mathematical Science, Faculty of Engineering, also at Kyoto University.
+I have just defended my PhD in formal methods and control at the [Laboratory of Signals and Systems (L2S)](https://l2s.centralesupelec.fr), [CentraleSupélec](https://www.centralesupelec.fr/en/), [University of Paris-Saclay](https://www.universite-paris-saclay.fr/en/) in France. I completed my master's degree at the Graduate School of Informatics, [Kyoto University](https://www.kyoto-u.ac.jp/en), advised by Prof. [Toshiyuki Ohtsuka](http://www.ids.sys.i.kyoto-u.ac.jp/~ohtsuka/index.htm), and my bachelor's degree at the School of Informatics and Mathematical Science, Faculty of Engineering, also at Kyoto University.
 
 <style>
 .about h2 {
