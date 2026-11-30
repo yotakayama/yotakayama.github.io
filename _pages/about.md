@@ -20,7 +20,8 @@ selected_papers: false # includes a list of papers marked as "selected={true}"
 ---------------------------------------
 Hi, I'm Yoshinari Takayama. I work on making formal guarantees hold up on real systems — taking control specifications that are expressive on paper and making them *tractable* to compute, *real* to deploy, and *sound* to trust.
 
-I have just defended my PhD in formal methods and control at the [Laboratory of Signals and Systems (L2S)](https://l2s.centralesupelec.fr), [CentraleSupélec](https://www.centralesupelec.fr/en/), [University of Paris-Saclay](https://www.universite-paris-saclay.fr/en/) in France. I completed my master's degree at the Graduate School of Informatics, [Kyoto University](https://www.kyoto-u.ac.jp/en), and my bachelor's degree at the School of Informatics and Mathematical Science, Faculty of Engineering, also at Kyoto University.
+I have just defended my PhD thesis titled ["Specification-Driven Layered Control : Co-Design through
+Heterogeneous Contracts and Safety-Liveness Decomposition"](https://theses.hal.science/tel-05879848v1/document) in formal methods and control at the [Laboratory of Signals and Systems (L2S)](https://l2s.centralesupelec.fr), [CentraleSupélec](https://www.centralesupelec.fr/en/), [University of Paris-Saclay](https://www.universite-paris-saclay.fr/en/) in France. I completed my master's degree at the Graduate School of Informatics, [Kyoto University](https://www.kyoto-u.ac.jp/en), and my bachelor's degree at the School of Informatics and Mathematical Science, Faculty of Engineering, also at Kyoto University.
 
 <style>
 .about h2 {
